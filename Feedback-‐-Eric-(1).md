@@ -1,0 +1,15 @@
+# <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/48c16650-8248-43c0-b055-1db0106e5234"> Feedback - Eric 
+
+### 05/04/2024 
+
+<p>It was the first round of feedback! Eric was definitely surprised by the fact that I already had written some code. He told me to slow it down a little and think things more through. Something most of the teachers have been telling me lately. While my effort is commendable, I often stumble by my own fastness, causing me the overlook some other important matters. Aside from this, he liked my prototype so far. 
+
+## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/48c16650-8248-43c0-b055-1db0106e5234">  Eric's Feedback in detail: 
+
+<ul>
+<li>Make sure my "sound effects" don't intervene with the screenReader's reading</li>
+<li>Think of out-of-the-box sound effects.</li>
+<li>Not to worry much about styling, but rather lay-out</li>
+</ul>
+
+Taking this feedback in account, I made sure I would improve my prototype for Petra's next visit.</p> 
