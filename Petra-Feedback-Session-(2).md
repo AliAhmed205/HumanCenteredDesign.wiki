@@ -10,3 +10,12 @@
 <li>Petra suggested letting the screen reader finish speaking before playing sound effects.</li>
 <li>She questioned the comparison between font and clothing colors, prompting a reconsideration of the matching implementation.</li>
 </ul>
+
+# <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/019f5062-032d-467c-9558-d6261d111090" alt="logo"> Reflecting on Petra's feedback (2)
+
+<p>Reflecting on Petra's feedback and suggestions, I'm struck by how her insights have opened new perspectives for refining my application. Her positive reaction to my app's initial demonstration was encouraging, yet it was her constructive feedback that truly resonated with me.
+
+Petra's suggestion to allow the screen reader to finish speaking before playing sound effects highlighted an aspect of accessibility that I hadn't fully considered. It underscores the importance of ensuring that all users, regardless of their abilities, can interact with my app seamlessly. Incorporating this adjustment not only enhances accessibility but also demonstrates my commitment to creating an inclusive user experience.
+
+Moreover, Petra's inquiry into the concept of colors challenged my assumptions and prompted me to reevaluate my approach to matching technology. Her question about the compatibility of different colors, akin to red shoes complementing an all-black outfit, encouraged me to think beyond conventional norms.</p>
+
