@@ -12,4 +12,6 @@
 <li>Not to worry much about styling, but rather lay-out</li>
 </ul>
 
+<p> He was also curious how I would be dividing the clothing types for Petra to choose. My initial idea is to have a script that can identify clashing contrasts, and use that as a way to dictate that something's unfit to match.</p> 
+
 Taking this feedback in account, I made sure I would improve my prototype for Petra's next visit.</p> 
