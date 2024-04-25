@@ -6,6 +6,20 @@
 
 <p>I decided to start refactoring. After spending a weekend contemplating, I realized how I might approach it. I visited several websites such as <a href="https://www.vogue.nl/">Vogue</a>, <a href="https://www.elle.com/nl/">Elle</a>, and a few others to see what they recommend and showcase in terms of fashion. What struck me the most was the sleek styling and the unique typography. This served as a solid starting point for my refactoring efforts.</p>
 
+### Styling
+
+<p>within the :root , I've set the values for various design elements. Each custom property begins with "--sightless-" followed by a descriptive name. These properties are used to define typography and color preferences for the document. For instance, "--sightless-logo" specifies the font family for the logo text, while "--sightless-paragraph" sets the font family for paragraph text. The "--sightless-bg-color" and "--sightless-font-color" properties determine the background and font colors respectively, contributing to the overall visual theme of the document. Additionally, "--sightless-white" defines a specific shade of whitesmoke for use within the document.<.p>
+
+```CSS
+:root {
+  --sightless-logo: "Abril Fatface", serif;
+  --sightless-paragraph: "Lora", serif;
+  --sightless-bg-color: #ece5e7;
+  --sightless-font-color: #242424;
+  --sightless-white: whitesmoke;
+}
+```
+
 ### Figma prototype 
 
 <p>Flow: Register clothing, create an outfit. And adding them to the localStorage.</p>
