@@ -121,9 +121,76 @@ function beginMetKleding(gelegenheid) {
   speakText("Waar wil je mee beginnen? Kies uit een van de volgende opties onderin"); // Toegevoegd om de tekst voor te lezen
 }
 ```
+<p>The <b>toonOverzichtKleding()</b> function retrieves the "overzichtKleding" element from the HTML document and clears its contents. If there are clothing choices stored in the gemaakteKeuzes array, it creates a heading for the overview, then iterates through each choice, creating a paragraph element for each one. Each paragraph includes a click event listener to allow users to remove a choice when clicked. After adding all choices to the overview, the function displays it and announces the choices using the speakText() function. Additionally, it updates the text content of the "kledingTekst" element to prompt the user to choose what to wear next if choices are present.
 
+The <b>speakText()</b> function utilizes the Web Speech API to convert text to speech and speak it aloud.
 
+The <b>toonKledingType()</b> function updates the text content of the "kledingTekst" element to prompt the user to choose what type of clothing to begin with. It creates buttons for different clothing types (e.g., headwear, tops, bottoms, footwear) and adds event listeners to each button to update the <b>huidigKledingType</b> variable and display clothing options for the selected type. Finally, it calls <b>toonGemaakteKeuzes()</b> and <b>toonOverzichtKleding()</b> functions to display any previously made choices and update the overview of choices.</p>
 
+```JS
+function toonOverzichtKleding() {
+  var overzichtKleding = document.getElementById("overzichtKleding");
+  if (!overzichtKleding) return; // Controleer of het element bestaat
+
+  overzichtKleding.innerHTML = "";
+
+  if (gemaakteKeuzes.length > 0) {
+    var overzichtHeading = document.createElement("h2");
+    overzichtHeading.textContent = "Overzicht:";
+    overzichtKleding.appendChild(overzichtHeading);
+
+    gemaakteKeuzes.forEach(function (keuze) {
+      var item = document.createElement("p");
+      item.textContent = keuze;
+      item.addEventListener("click", function () {
+        verwijderKeuze(keuze);
+      });
+      overzichtKleding.appendChild(item);
+    });
+
+    overzichtKleding.style.display = "block"; // Toon het overzicht
+    speakText("Overzicht van gemaakte keuzes: " + gemaakteKeuzes.join(", ")); // Voorgelezen overzicht van gemaakte keuzes
+
+    // Controleer of er al een keuze is gemaakt en deze in het overzicht staat
+    // Als dat het geval is, verander dan de tekst van "Waar wil je mee beginnen?" naar "Wat wil je nu aantrekken?"
+    var kledingTekst = document.getElementById("kledingTekst");
+    if (kledingTekst.textContent === "Waar wil je mee beginnen?") {
+      speakText("Wat wil je nu aantrekken?")
+      kledingTekst.textContent = "Wat wil je nu aantrekken?";
+    }
+  } else {
+    overzichtKleding.style.display = "none"; // Verberg het overzicht als er geen keuzes zijn
+  }
+}
+
+function speakText(text) {
+  var synth = window.speechSynthesis;
+  var utterThis = new SpeechSynthesisUtterance(text);
+  synth.speak(utterThis);
+}
+
+function toonKledingType() {
+  var kledingTekst = document.getElementById("kledingTekst");
+  var kledingLijst = document.getElementById("kledingLijst");
+
+  kledingTekst.textContent = "Waar wil je mee beginnen?";
+  kledingLijst.innerHTML = "";
+
+  var kledingTypes = ["Hoofddeksels", "Bovenkleding", "Onderkleding", "Schoeisel"];
+  kledingTypes.forEach(function (kledingType) {
+    var item = document.createElement("button");
+    item.textContent = kledingType;
+    item.addEventListener("click", function () {
+      huidigKledingType = kledingType;
+      toonKledingOpties(kledingType);
+    });
+    kledingLijst.appendChild(item);
+  });
+
+  toonGemaakteKeuzes();
+  toonOverzichtKleding(); // Voeg dit toe om het overzicht bij te werken
+}
+```
 
 
 
