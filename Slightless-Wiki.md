@@ -4,7 +4,7 @@
 
 <p>Welcome to the official wiki for Sightless, a groundbreaking accessibility tool designed to empower individuals with visual impairments to navigate digital environments with ease. Sightless revolutionizes the way blind users interact with technology by providing innovative solutions that bridge the gap between visual content and accessible information. This wiki serves as a comprehensive guide to understanding Sightless, its features, implementation, and the impact it has on enhancing digital accessibility for all. Whether you're a developer, a user, or simply curious about inclusive design, this wiki is your go-to resource for diving deep into the world of Sightless.</p>
 
-<img width="80%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/bd98f5ea-68cc-45cb-8bab-3ed39deeebb0">
+<img width="100%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/bd98f5ea-68cc-45cb-8bab-3ed39deeebb0">
 <br>
 <br>
 
