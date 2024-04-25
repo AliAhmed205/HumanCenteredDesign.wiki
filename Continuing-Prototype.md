@@ -4,6 +4,14 @@
 
 <p>After making sure the show-hide option was fully functional, I went to the next step. Working with hardcoded options so I can understand the flow better.This code dynamically generates clothing options based on the selected clothing type. It initializes an empty array and fills it with specific clothing options depending on the type of clothing chosen (e.g., headwear, tops, bottoms, footwear). Each clothing type has a predefined set of options, ensuring a diverse selection tailored to the user's needs.</p>
 
+```HTML
+    <div id="kledingKeuze" style="display: none;">
+        <h2 id="kledingTekst"></h2>
+        <ul id="kledingLijst"></ul>
+        <p id="keuzeTekst"></p>
+    </div>
+```
+
 ```JS
  // Genereer kledingopties (voorbeeld: dummy data)
   var kledingOpties = [];
