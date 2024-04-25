@@ -85,3 +85,23 @@ Petra prefers an objective description style and typically filters clothing opti
 ## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/912037db-261c-43c0-b8aa-7371428e34a8"> Concept
 
 <p>After careful consideration, I started drafting a logical and user-friendly flow for Petra. I pondered whether the app already possesses her clothing data or if I need to set up a database for her. Should I integrate a form for her to register her clothing? Considering the variability in tastes, I wondered about the mechanics of matching clothes. What criteria should I incorporate for successful pairings? These questions prompted me to delve deeper into the design process.</p>
+
+### I created this tree to give me a more visual idea of what I wish to accomplish 
+
+```
+├── README.md
+├── audio
+│    │
+│    └── (additional .mp3's I will use) 
+│
+├── create.html
+├── edit.html
+├── form.html
+├── img
+│   ├── blue-pink-halftone-background-free-vector_619991-57.avif
+│   ├── favicon.ico
+│   └── favicon.svg
+├── index.html
+├── script.js
+└── style.css
+```
