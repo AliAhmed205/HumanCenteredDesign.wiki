@@ -4,4 +4,7 @@
 
 <img src="https://i.pinimg.com/originals/84/a6/2f/84a62f7ff3fe058b862cf83e74c656b0.gif">
 
+# <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/b68fe88c-2560-422f-97f7-1a11a0873b34"> Reflecting on the feedback
+
+<p>Tamara had definitely made some valid points. Like I said with Eric's feedback, creating something that you're usually unfamiliar with can be quite challenging.I had to reevaluate with myself and think deeply wether I wanna continue with my current approach or look for another way to implement both worlds. Even though it was finally weekend, I still felt the need of deciding which way I wanted to go with this. Needless to say, her feedback definitely gave me a number of good insights</p>
 
