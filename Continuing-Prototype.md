@@ -152,9 +152,9 @@ The toonOverzichtKleding() function is responsible for generating and displaying
 
 Next, the function clears the inner HTML content of the overzichtKleding element to ensure a clean slate for displaying the clothing choices.
 
-If there are clothing choices stored in the gemaakteKeuzes array (i.e., if gemaakteKeuzes.length > 0), the function creates a heading element (<h2>) titled "Overzicht:", appends it to the overzichtKleding element, and iterates through each choice in the gemaakteKeuzes array.
+If there are clothing choices stored in the gemaakteKeuzes array (i.e., if gemaakteKeuzes.length > 0), the function creates a heading element h2 titled "Overzicht:", appends it to the overzichtKleding element, and iterates through each choice in the gemaakteKeuzes array.
 
-For each choice, the function creates a paragraph element (<p>) containing the text content of the choice. It adds an event listener to this paragraph element so that when clicked, the choice can be removed by invoking the verwijderKeuze() function with the choice as an argument. These paragraph elements are appended to the overzichtKleding element.
+For each choice, the function creates a paragraph element p containing the text content of the choice. It adds an event listener to this paragraph element so that when clicked, the choice can be removed by invoking the verwijderKeuze() function with the choice as an argument. These paragraph elements are appended to the overzichtKleding element.
 
 The function then sets the display style of the overzichtKleding element to "block" to make the overview visible. Additionally, it calls the speakText() function to verbally announce the overview of the user's choices.
 
