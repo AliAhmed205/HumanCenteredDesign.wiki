@@ -4,7 +4,7 @@
 * [Feedback - Eric (1)](https://github.com/AliAhmed205/HumanCenteredDesign/wiki/Feedback-%E2%80%90-Eric-(1))
 
 ## <img width="7%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/b75ab605-4030-4d22-b67f-c0d9bf0b95da"> Week 2
-* [Continuing Prototype](https://github.com/AliAhmed205/HumanCenteredDesign/wiki/Interview-&-Concept)
+* [Continuing Prototype](https://github.com/AliAhmed205/HumanCenteredDesign/wiki/Continuing-Prototype)
 * [Petra Feedback Session 2](https://github.com/AliAhmed205/HumanCenteredDesign/wiki/Feedback%E2%80%901)
 * [Feedback - Tamara](https://github.com/AliAhmed205/HumanCenteredDesign/wiki/Feedback%E2%80%901)
 
