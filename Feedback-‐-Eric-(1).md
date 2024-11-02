@@ -2,7 +2,7 @@
 
 ### 05/04/2024 
 
-<p>It was the first round of feedback! Eric was definitely surprised by the fact that I already had written some code. He told me to slow it down a little and think things more through. Something most of the teachers have been telling me lately. While my effort is commendable, I often stumble by my own fastness, causing me the overlook some other important matters. Aside from this, he liked my prototype so far. 
+<p>Today was the first round of feedback! Eric was pleasantly surprised to see that I had already written some code. He advised me to slow down and think things through more carefully—something several teachers have been telling me lately. While my enthusiasm is appreciated, I often rush and overlook important details. That said, he was pleased with my prototype so far.</p>
 
 ## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/48c16650-8248-43c0-b055-1db0106e5234">  Eric's Feedback in detail: 
 
@@ -12,7 +12,7 @@
 <li>Not to worry much about styling, but rather lay-out</li>
 </ul>
 
-<p> He was also curious how I would be dividing the clothing types for Petra to choose. My initial idea is to have a script that can identify clashing contrasts, and use that as a way to dictate that something's unfit to match.</p> 
+<p>He was also interested in how I planned to categorize the clothing types for Petra. My initial idea is to create a script that identifies clashing contrasts, which will help determine if items are unsuitable for matching.</p>
 
 ## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/48c16650-8248-43c0-b055-1db0106e5234">  Reflecting on the feedback
 
