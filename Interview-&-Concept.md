@@ -2,7 +2,7 @@
 
 ### 03/04/2024
 
-<p>Today, we received the briefing for the course <b>Human Centered Design</b>. Vasilis and Eric introduced us to various cases. I was grouped with several others and assigned to Petra. Petra is blind. She utilizes a variety of tools for navigation, including a braille keyboard and a screen reader. These devices are designed to convert visual designs into usable information for her. However, much is lost in translation because not everything can be converted or functions very inefficiently. Petra works at Cliëntenbelang Amsterdam as a policy officer for Accessibility and Mobility and also runs her own translation agency. Additionally, she volunteers at the listening line and enjoys sports. Shortly after, Petra joined us in person, and we were given the opportunity to interview her.</p>
+Today, we received the briefing for the Human Centered Design course. Vasilis and Eric introduced various cases, and I was assigned to work with Petra, who is blind. She uses tools like a braille keyboard and a screen reader to navigate, although these tools often have limitations in translating visual information. Petra works at Cliëntenbelang Amsterdam as a policy officer for Accessibility and Mobility, runs her own translation agency, and enjoys volunteering and sports. Shortly after, Petra joined us in person for an interview.
 
 ## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/912037db-261c-43c0-b8aa-7371428e34a8"> Interview
 
@@ -84,7 +84,8 @@ Petra prefers an objective description style and typically filters clothing opti
 
 ## <img width="3%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/912037db-261c-43c0-b8aa-7371428e34a8"> Concept
 
-<p>After careful consideration, I started drafting a logical and user-friendly flow for Petra. I pondered whether the app already possesses her clothing data or if I need to set up a database for her. Should I integrate a form for her to register her clothing? Considering the variability in tastes, I wondered about the mechanics of matching clothes. What criteria should I incorporate for successful pairings? These questions prompted me to delve deeper into the design process.</p>
+<p>After considering Petra's needs, I began drafting a logical and user-friendly flow for the app. I pondered whether to utilize existing clothing data or set up a new database. Should I include a form for her to register her clothing? I also thought about how to effectively match clothing items and what criteria would be necessary for successful pairings, prompting further exploration into the design process.</p>
+
 
 ### I created this tree to give me a more visual idea of what I wish to accomplish 
 
