@@ -58,7 +58,7 @@ Since Petra is very detail-oriented, I decided to let her choose which clothing 
 
 ### Script 
 
-<p>This code sets up event listeners for buttons that represent different clothing categories (casual, business, festive, funeral, and no preference). Once the DOM is loaded, each button gets a click event that calls the beginMetKleding() function with the selected category as an argument. Additionally, a focus event listener on the clothing list triggers the speakText() function, which reads the button’s text aloud, supporting users who use screen readers or other assistive tools.</p>
+<p>This code sets up event listeners for buttons that represent different clothing categories (casual, business, festive, funeral, and no preference). Once the DOM is loaded, each button gets a click event that calls the <b>beginMetKleding()</b> function with the selected category as an argument. Additionally, a focus event listener on the clothing list triggers the <b>speakText()</b> function, which reads the button’s text aloud, supporting users who use screen readers or other assistive tools.</p>
 
 ```JS
 document.addEventListener("DOMContentLoaded", function () {
@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 ### The `BeginMetKleding(Gelegenheid)`Function 
 
-<p>This code initializes an array named gemaakteKeuzes and a variable named huidigKledingType, which is initially empty. It defines a function named beginMetKleding() that takes a parameter gelegenheid, representing the occasion for selecting clothing. Inside this function, it retrieves references to HTML elements with IDs "welkomBericht" and "kledingKeuze". It sets the CSS display property of the "welkomBericht" element to "none" and that of the "kledingKeuze" element to "block", effectively hiding the welcome message and displaying the clothing selection interface. Two functions, toonKledingType() and toonOverzichtKleding(), are called to display the clothing type and an overview of available clothing, respectively. Lastly, the code calls the speakText() function to announce a message asking the user to choose from the options displayed at the bottom of the interface.</p>
+This code initializes an array called `gemaakteKeuzes` and an initially empty variable `huidigKledingType`. The function `beginMetKleding(gelegenheid)` takes an occasion as a parameter. Inside this function, it hides the welcome message (`welkomBericht`) and shows the clothing selection interface (`kledingKeuze`). It then calls `toonKledingType()` and `toonOverzichtKleding()` to display the clothing type and an overview of available options. Finally, `speakText()` is called to prompt the user to choose from the options at the bottom of the interface.
 
 ```JS
 var gemaakteKeuzes = [];
@@ -119,11 +119,11 @@ function beginMetKleding(gelegenheid) {
   speakText("Waar wil je mee beginnen? Kies uit een van de volgende opties onderin"); // Toegevoegd om de tekst voor te lezen
 }
 ```
-<p>The <b>toonOverzichtKleding()</b> function retrieves the "overzichtKleding" element from the HTML document and clears its contents. If there are clothing choices stored in the gemaakteKeuzes array, it creates a heading for the overview, then iterates through each choice, creating a paragraph element for each one. Each paragraph includes a click event listener to allow users to remove a choice when clicked. After adding all choices to the overview, the function displays it and announces the choices using the speakText() function. Additionally, it updates the text content of the "kledingTekst" element to prompt the user to choose what to wear next if choices are present.
+The toonOverzichtKleding() function retrieves the "overzichtKleding" element and clears its contents. If there are selections in the gemaakteKeuzes array, it creates a heading for the overview and iterates through each choice, generating a paragraph for each one. Each paragraph has a click event listener, allowing users to remove the selection by clicking on it. Once all choices are added, the overview is displayed, and the speakText() function is called to announce the selections. If there are choices present, the text content of the "kledingTekst" element is updated to prompt the user to choose their next outfit.
 
-The <b>speakText()</b> function utilizes the Web Speech API to convert text to speech and speak it aloud.
+The speakText() function uses the Web Speech API to convert text to speech and vocalize it.
 
-The <b>toonKledingType()</b> function updates the text content of the "kledingTekst" element to prompt the user to choose what type of clothing to begin with. It creates buttons for different clothing types (e.g., headwear, tops, bottoms, footwear) and adds event listeners to each button to update the <b>huidigKledingType</b> variable and display clothing options for the selected type. Finally, it calls <b>toonGemaakteKeuzes()</b> and <b>toonOverzichtKleding()</b> functions to display any previously made choices and update the overview of choices.</p>
+The toonKledingType() function updates the "kledingTekst" element to prompt the user to select a clothing type. It creates buttons for various categories (such as headwear, tops, bottoms, and footwear) and assigns event listeners to each button. When clicked, these buttons update the huidigKledingType variable and display the corresponding clothing options. Finally, the function calls toonGemaakteKeuzes() and toonOverzichtKleding() to present any previous choices and refresh the selections overview.
 
 ```JS
 function toonOverzichtKleding() {
