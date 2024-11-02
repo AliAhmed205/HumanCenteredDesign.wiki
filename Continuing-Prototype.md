@@ -51,11 +51,10 @@
 
 <img width="1507" alt="Scherm­afbeelding 2024-04-25 om 04 09 49" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/031c66af-357f-4039-b793-510172e7d496">
 
-<p>This segment dynamically populates a list of clothing options based on the available choices. It begins by setting the text content of an element named kledingTekst to "Hier zijn de opties:" and clears the inner HTML content of another element named kledingLijst.
+<p>This segment dynamically populates a list of clothing options based on available choices. It starts by setting the text content of an element named **kledingTekst** to "Hier zijn de opties:" and clears the inner HTML of another element called **kledingLijst**.
+Next, it iterates through each option in the kledingOpties array. For each option, it checks if it hasn't already been selected (!gemaakteKeuzes.includes(optie)). If the option is new, it creates a button element for it, sets the button's text content to the option value, and adds a click event listener that triggers the maakKeuze() function with the option as an argument.
 
-Next, it iterates through each option in the kledingOpties array. For each option, it checks if the choice has not already been made (!gemaakteKeuzes.includes(optie)). If the option is new, it creates a button element representing the option, sets its text content to the option value, and adds a click event listener to it. When clicked, the button triggers a function called maakKeuze() with the option as an argument.
-
-Additionally, for specific options, event listeners are added to play audio feedback when the option gains focus. For example, when the option "Groen, oh sorry, bedoelde turquoise muts." gains focus, it plays a wind sound effect, and for "Blauwe blouse met glitters", it plays a glitter sound effect after a short delay.
+Additionally, for certain options, event listeners are added to provide audio feedback when the option gains focus. For instance, when "Groen, oh sorry, bedoelde turquoise muts." is focused, it plays a wind sound effect, while "Blauwe blouse met glitters" triggers a glitter sound effect after a brief delay.</p>
 
 After adding all options to the list, the function toonGemaakteKeuzes() is called to display any previously made choices.</p>
 
@@ -156,15 +155,12 @@ function maakKeuze(keuze) {
 <img width="1509" alt="Scherm­afbeelding 2024-04-25 om 04 13 42" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/b53f525e-b8d2-4764-aa63-c3c0f15e586a">
 <p>toonOverzichtKleding() to display the overview of clothing choices.
 
-The toonOverzichtKleding() function is responsible for generating and displaying an overview of the user's clothing choices. It begins by retrieving the HTML element with the ID "overzichtKleding" and assigning it to the variable overzichtKleding. If this element does not exist, the function returns early.
+The toonOverzichtKleding() function creates and shows an overview of the user’s clothing choices. It starts by getting the HTML element with the ID overzichtKleding and stores it in a variable. If this element isn't found, the function simply stops running.
 
-Next, the function clears the inner HTML content of the overzichtKleding element to ensure a clean slate for displaying the clothing choices.
+Then, it clears out the existing content of overzichtKleding to prepare for the new clothing choices. If there are items in the gemaakteKeuzes array (meaning the user has made some choices), it adds a heading that says "Overzicht:" and puts it into the overzichtKleding element. The function then goes through each choice in the gemaakteKeuzes array.
 
-If there are clothing choices stored in the gemaakteKeuzes array (i.e., if gemaakteKeuzes.length > 0), the function creates a heading element h2 titled "Overzicht:", appends it to the overzichtKleding element, and iterates through each choice in the gemaakteKeuzes array.
+For each choice, it creates a p element with the text of the choice. It also adds a click event listener to this paragraph so that when it’s clicked, the choice can be removed by calling the verwijderKeuze() function. These paragraphs are added to the overzichtKleding element.
 
-For each choice, the function creates a paragraph element p containing the text content of the choice. It adds an event listener to this paragraph element so that when clicked, the choice can be removed by invoking the verwijderKeuze() function with the choice as an argument. These paragraph elements are appended to the overzichtKleding element.
+After that, the function sets the display style of overzichtKleding to "block," making it visible to the user, and it calls the speakText() function to announce the user’s choices out loud.
 
-The function then sets the display style of the overzichtKleding element to "block" to make the overview visible. Additionally, it calls the speakText() function to verbally announce the overview of the user's choices.
-
-Finally, the function checks if there is already a clothing choice displayed and changes the text content of the "kledingTekst" element to "Wat wil je nu aantrekken?" if applicable. This change in text content is accompanied by an auditory announcement to guide the user through the clothing selection process.</p>
-
+Finally, it checks if there are any clothing choices displayed and updates the text of the kledingTekst element to say "Wat wil je nu aantrekken?" if needed. This text change also comes with an audio cue to help guide the user through the clothing selection process.
