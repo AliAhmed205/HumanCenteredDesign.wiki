@@ -2,19 +2,17 @@
 
 ### 04/04/2024 
 
-<p>After a day's rest, I immediately started sketching out the flow using VS Code. I had two options: either work with individual pages or dynamically change everything. I opted for the latter and decided to see how far I could go with data-show and data-hide, which I had used during the Browser Technology course, in order to convey the process effectively to the user.</p>
+<p>After a day’s rest, I began sketching the flow in VS Code. I had two options: use separate pages or dynamically update content. I chose the dynamic route, using data-show and data-hide—techniques I learned in my Browser Technology course—to guide the user through the process.</p>
 
 ## <img width="2.5%" src="https://github.com/AliAhmed205/HumanCenteredDesign/assets/118130116/48c16650-8248-43c0-b055-1db0106e5234"> Values and Options 
 
-<p>Because Petra is detail-oriented, I decided to give her the option to determine which clothing item she registers herself. That's right, I decided to implement a functionality that allows the user to add their own clothing. Of course, I want to make the registration process as logical as possible through categories and values. I'm still determining what the form will consist of, but for now; these following categories should do:</p>
+Since Petra is very detail-oriented, I decided to let her choose which clothing items to register herself. To make this process logical, I organized it into categories. Currently, these categories include:
 
-<ul>
-<li><b>Casual</b>(Standard clothing. Something you can wear without standing out too much.)</li> 
-<li><b>Zakelijk</b>(For business-related occasions.)</li> 
-<li><b>Feestelijk</b>(For parties and other kind of festivities. Where it's all ABOUT standing out.)</li> 
-<li><b>Begrafenis</b>(For funerals, as dark as that sound! If we're being inclusive, we've got to include the unordinary.)</li> 
-<li><b>Geen voorkeur</b>(No preference. She can wear whatever she wants.)</li> 
-</ul>
+- **Casual**: Everyday clothing, low-key and unobtrusive.
+- **Zakelijk**: For business or professional settings.
+- **Feestelijk**: For parties and festive occasions where standing out is key.
+- **Begrafenis**: For funerals—an inclusive option, even for somber events.
+- **Geen voorkeur**: No specific preference; she can wear anything she likes.
 
 ### HTML
 
@@ -60,7 +58,7 @@
 
 ### Script 
 
-<p>This code sets up event listeners to handle user interactions with buttons related to different clothing options. It first waits for the DOM content to be loaded before retrieving references to various buttons representing different attire categories, such as casual, business, festive, funeral, and irrelevant. Each button is assigned a click event listener that triggers a function called beginMetKleding() with the corresponding attire category as an argument when clicked. Additionally, the code adds an event listener to detect focus events within a clothing list element. When a button inside this list gains focus, the speakText() function is called to announce the button's text content, likely aiding users who rely on screen readers or other assistive technologies to navigate the interface.</p> 
+<p>This code sets up event listeners for buttons that represent different clothing categories (casual, business, festive, funeral, and no preference). Once the DOM is loaded, each button gets a click event that calls the beginMetKleding() function with the selected category as an argument. Additionally, a focus event listener on the clothing list triggers the speakText() function, which reads the button’s text aloud, supporting users who use screen readers or other assistive tools.</p>
 
 ```JS
 document.addEventListener("DOMContentLoaded", function () {
